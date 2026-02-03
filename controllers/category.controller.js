@@ -4,6 +4,7 @@ const {
   getAllCategoryService,
   getCategoryByIdService,
   deleteCategoryByIdService,
+  updateCategoryByIdService
 } = require("../services/category.service");
 
 const createCategoryController = async (req, res) => {
@@ -111,4 +112,5 @@ module.exports = {
   getCategoryByIdController,
   getCategoryByNameController,
   deleteCategoryByIdController,
+  updateCategoriesByIdController
 };

@@ -31,4 +31,5 @@ module.exports = {
   getAllCategoryService,
   getCategoryByIdService,
   deleteCategoryByIdService,
+  updateCategoryByIdService
 };
